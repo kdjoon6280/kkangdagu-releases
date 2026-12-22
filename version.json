@@ -1,8 +1,8 @@
 {
   "packageId": "com.djgs.kkangdagu",
-  "versionCode": 1,
-  "versionName": "0.1.0",
+  "versionCode": 2,
+  "versionName": "0.1.1",
   "apk": "Kkangdagu.apk",
-  "size": 20534276,
-  "sha256": "aa1d1e314161365326768ccbff84c8d634359cee18d36ed945e48fbc1fbeb2b3"
+  "size": 23437842,
+  "sha256": "2da995cf4f8b1235fc147bc30e63460470a907cc0576d372f0fe040140926a33"
 }
